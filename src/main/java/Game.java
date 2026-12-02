@@ -16,8 +16,21 @@ public class Game {
         System.out.print("Role: ");
         String role = scanner.nextLine();
 
-        System.out.println("Your name is " + name + " and your role is " + role + ".");
+        // Make a new Player using the scanner input.
+        Player playerOne = new Player(name, role);
+
+        System.out.println("Your name is " + playerOne.name + " and your role is " + playerOne.role + ".");
         
+        playerOne.takeDamage(33);
+        playerOne.takeDamage(66);
+        playerOne.takeDamage(22);
+
+        Player playerTwo = new Player("Angel", "President");
+
+        playerTwo.takeDamage(33);
+        playerTwo.takeDamage(66);
+        playerTwo.takeDamage(11);
+
         // TODO Create character by collecting user input (name + role.
 
         // TODO Print character sheet.
@@ -26,11 +39,11 @@ public class Game {
         printDramaticText("Our adventure begins in a shady tavern ...");
 
         // Roll a d20
-        System.out.print("Press Enter to roll a d20.");
-        scanner.nextLine();
+        // System.out.print("Press Enter to roll a d20.");
+        // scanner.nextLine();
 
-        int roll = (int)(Math.random() * 20) + 1;
-        Ascii.drawD20(roll);
+        // int roll = (int)(Math.random() * 20) + 1;
+        // Ascii.drawD20(roll);
 
         // TODO Continue ...
     }
